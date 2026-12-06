@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', sans-serif;
+    background-color: #F5F3ED;
+    color: #101010;
+  }
+
+  h1, .font-display {
+    font-family: 'Anton', sans-serif;
+    letter-spacing: 0.01em;
+  }
+
+  h2, h3, h4, .font-heading {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+
+  .font-mono {
+    font-family: 'IBM Plex Mono', monospace;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #2455FF;
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle editorial grain overlay */
+.grain-overlay {
+  background-image: radial-gradient(rgba(16, 16, 16, 0.06) 1px, transparent 0);
+  background-size: 16px 16px;
+}
+
+/* Minimal brutalist border utility */
+.brutal-border {
+  border: 1px solid #101010;
+}
+
+.brutal-shadow {
+  box-shadow: 4px 4px 0px #101010;
+}
+
+.brutal-shadow-sm {
+  box-shadow: 2px 2px 0px #101010;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none !important;
+  }
+  * {
+    scroll-behavior: auto !important;
+  }
+}
